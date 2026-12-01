@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru" data-theme="black" data-accent="silver">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NOIR WAVE</title>
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NOIR WAVE">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash"><img src="assets/icons/icon-192.png" alt="NOIR WAVE"><p>NOIR WAVE</p></div>
+<div id="app">
+  <nav class="side panel" id="side">
+    <div class="brand"><img src="assets/icons/icon-192.png" alt=""><b>NOIR WAVE</b></div>
+    <div class="links" id="links"></div>
+    <div class="sidehd">Плейлисты</div>
+    <div class="sidepl" id="sidepl"></div>
+  </nav>
+  <main id="main" class="panel"><div id="view"></div></main>
+  <aside class="now panel" id="now">
+    <div class="nowhead"><button class="ib" data-a="close" aria-label="Свернуть" id="closeNow"></button><span>Сейчас играет</span></div>
+    <div class="nowcov"><img data-np="art" alt=""></div>
+    <div class="nowinfo"><div class="meta"><h2 data-np="title">Ничего не играет</h2><p data-np="artist">Выберите трек</p></div><button class="ib" data-act="fav" aria-label="Избранное" data-ic="heart"></button></div>
+    <div class="seekrow"><span data-np="cur">0:00</span><input type="range" class="seek" min="0" max="1000" value="0" aria-label="Перемотка"><span data-np="dur">0:00</span></div>
+    <div class="ctl" data-slot="ctl"></div>
+    <div class="qh"><b>Далее</b><button class="txt" data-a="qclear">Очистить</button></div>
+    <div id="queue"></div>
+  </aside>
+  <footer id="pl">
+    <i class="bar"></i>
+    <div class="pinfo" data-a="open"><img data-np="art" alt=""><div class="meta"><b data-np="title"></b><span data-np="artist"></span></div></div>
+    <div class="pmini"><button class="ib" data-act="play" aria-label="Play/Pause"></button><button class="ib" data-act="next" aria-label="Следующий"></button></div>
+    <div class="pmid"><div class="ctl" data-slot="ctl"></div><div class="seekrow"><span data-np="cur">0:00</span><input type="range" class="seek" min="0" max="1000" value="0" aria-label="Перемотка"><span data-np="dur">0:00</span></div></div>
+    <div class="pvol"><button class="ib" data-act="fav" aria-label="Избранное" data-ic="heart"></button><button class="ib" data-a="open" id="expand" aria-label="Развернуть"></button><span id="volic"></span><input type="range" id="vol" min="0" max="1" step="0.01" aria-label="Громкость"></div>
+  </footer>
+  <nav class="tabs" id="tabs"></nav>
+</div>
+<div id="modal"></div>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
